@@ -1,0 +1,21 @@
+ {
+                "meter_no": "MTR002",
+                "status": "QUEUED",
+                "data": {
+                    "data": {
+                        "pf": 0.977,
+                        "current": 10.02,
+                        "voltage": 228.9,
+                        "frequency": 50.03,
+                        "active_power": 2240.0
+                    },
+                    "time": "2026-11-26T17:47:53",
+                    "status": "success",
+                    "batch_id": "628",
+                    "meter_no": "MTR002",
+                    "command_id": "4b517687-c1e8-4178-98a7-035e4fbbb8cf",
+                    "command_type": "insta",
+                    "relay_status": "connected",
+                    "request_time": "2026-11-26 17:47:52.890102"
+                }
+            },
